@@ -133,6 +133,8 @@ Volumes accept fractions. `automate_track` covers volume, pan, pitch, filter cut
 
 An agent cannot hear. `analyze_audio` reports what it needs to judge a mix: integrated loudness in LUFS (ITU-R BS.1770), true peak, RMS, crest factor, clipped samples, DC offset, loudness range (`lraLu`), TT-style dynamic range (`dynamicRange`, with DR, mean, per-channel values and block count), stereo correlation, stereo image (including worst-window correlation and mono-fold loss), energy in six frequency bands, spectral centroid and the loop seam. Give it `sections` in bars to compare parts of a song, `pitch: true` to detect notes, and `spectrogram` to get a PNG returned as an image. It ends with plain-language warnings, for example a section that will thin out in mono.
 
+Analysis reports `lowEnd: { stereo, correlation, sideToMidDb, minWindowCorrelation, monoLowEnd }` below 120 Hz with 0.5-second windows. Stereo bass that fails the mono-safety check adds a targeted warning.
+
 Analysis reports `pump: { beats, profileDb, depthDb, dipSlice, pumping }` using the requested BPM or estimated tempo, or `null` without a usable tempo. The 16-slice beat profile floors silence at -90 dB and flags a mid-beat sidechain dip after at least 8 beats.
 
 Analysis reports `key: { key, tonic, mode, camelot, confidence, margin }`. The JavaScript `analyze()` helper accepts `expectedKey` as a major/minor key name or Camelot code, adding `expectedCamelot`, `match` and harmonic `compatible` checks (null for undetectable keys). Compose-batch passes its project key and warns on incompatible results.
