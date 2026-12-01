@@ -135,6 +135,8 @@ An agent cannot hear. `analyze_audio` reports what it needs to judge a mix: inte
 
 Analysis reports `lowEnd: { stereo, correlation, sideToMidDb, minWindowCorrelation, monoLowEnd }` below 120 Hz with 0.5-second windows. Stereo bass that fails the mono-safety check adds a targeted warning.
 
+Analysis reports `bandWidth: { stereo, low, mid, high, lowMono, widthRising }` with 120 Hz and 4 kHz crossovers. Each measured band reports `correlation` and `sideToMidDb`. Band measurements are unavailable at sample rates of 8 kHz or below.
+
 Analysis reports `pump: { beats, profileDb, depthDb, dipSlice, pumping }` using the requested BPM or estimated tempo, or `null` without a usable tempo. The 16-slice beat profile floors silence at -90 dB and flags a mid-beat sidechain dip after at least 8 beats.
 
 Analysis reports `key: { key, tonic, mode, camelot, confidence, margin }`. The JavaScript `analyze()` helper accepts `expectedKey` as a major/minor key name or Camelot code, adding `expectedCamelot`, `match` and harmonic `compatible` checks (null for undetectable keys). Compose-batch passes its project key and warns on incompatible results.
