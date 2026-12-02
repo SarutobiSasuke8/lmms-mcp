@@ -4,6 +4,8 @@ Tool changes that can affect an agent's saved workflow are listed here. The layo
 
 ## Unreleased
 
+- Add peak, RMS, crest factor and gated short-term loudness range to audio analysis, with advice for heavily compressed mixes.
+
 - Add low, mid and high stereo correlation and side-to-mid levels to audio analysis, with advice when width fails to rise across the bands.
 
 - Add low-band correlation, side-to-mid level and worst-window correlation to audio analysis, with a targeted bass mono-safety warning.
