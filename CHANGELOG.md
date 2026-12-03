@@ -4,6 +4,8 @@ Tool changes that can affect an agent's saved workflow are listed here. The layo
 
 ## Unreleased
 
+- Add a clip, true-peak and DC offset check to audio analysis, with advice for hard clipping, true-peak overs and DC offset.
+
 - Add peak, RMS, crest factor and gated short-term loudness range to audio analysis, with advice for heavily compressed mixes.
 
 - Add low, mid and high stereo correlation and side-to-mid levels to audio analysis, with advice when width fails to rise across the bands.
