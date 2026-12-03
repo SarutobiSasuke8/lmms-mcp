@@ -139,6 +139,8 @@ Analysis reports `bandWidth: { stereo, low, mid, high, lowMono, widthRising }` w
 
 Analysis reports `dynamics: { peakDb, rmsDb, crestDb, rangeDb, windows, squashed }` from the mono fold-down, using 0.4 s windows and a -70 dB gate for the short-term loudness range.
 
+Analysis reports `clip: { samplePeakDb, truePeakDb, clippedSamples, clipRuns, dcOffset, overs, clipped, dcWarning }`. It estimates true peak with 4× oversampling and counts runs of at least three consecutive samples at or above 0.999 absolute amplitude.
+
 Analysis reports `pump: { beats, profileDb, depthDb, dipSlice, pumping }` using the requested BPM or estimated tempo, or `null` without a usable tempo. The 16-slice beat profile floors silence at -90 dB and flags a mid-beat sidechain dip after at least 8 beats.
 
 Analysis reports `key: { key, tonic, mode, camelot, confidence, margin }`. The JavaScript `analyze()` helper accepts `expectedKey` as a major/minor key name or Camelot code, adding `expectedCamelot`, `match` and harmonic `compatible` checks (null for undetectable keys). Compose-batch passes its project key and warns on incompatible results.
