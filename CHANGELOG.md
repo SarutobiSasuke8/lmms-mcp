@@ -4,6 +4,8 @@ Tool changes that can affect an agent's saved workflow are listed here. The layo
 
 ## Unreleased
 
+- Add render-edge measurements and advice for abrupt starts, abrupt ends and excess silence.
+
 - Add a clip, true-peak and DC offset check to audio analysis, with advice for hard clipping, true-peak overs and DC offset.
 
 - Add peak, RMS, crest factor and gated short-term loudness range to audio analysis, with advice for heavily compressed mixes.
