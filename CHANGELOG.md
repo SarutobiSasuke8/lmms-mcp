@@ -4,6 +4,8 @@ Tool changes that can affect an agent's saved workflow are listed here. The layo
 
 ## Unreleased
 
+- Detect and report silence gaps within renders and suggest checking for muted buses, shortened samples or render glitches.
+
 - Add render-edge measurements and advice for abrupt starts, abrupt ends and excess silence.
 
 - Add a clip, true-peak and DC offset check to audio analysis, with advice for hard clipping, true-peak overs and DC offset.

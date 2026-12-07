@@ -143,6 +143,8 @@ Analysis reports `clip: { samplePeakDb, truePeakDb, clippedSamples, clipRuns, dc
 
 Analysis reports `edges: { leadSilenceSec, tailSilenceSec, startLevelDb, endLevelDb, abruptStart, abruptEnd, padded }`. It measures silence with a -60 dB gate and uses 5 ms peak windows at both render boundaries.
 
+Analysis also reports `dropouts: { gapCount, longestGapSec, totalGapSec, gaps, dropouts }`. It measures mid-render silence of at least 100 ms using a -60 dB gate and lists the first eight gaps with `startSec` and `durSec`.
+
 Analysis reports `pump: { beats, profileDb, depthDb, dipSlice, pumping }` using the requested BPM or estimated tempo, or `null` without a usable tempo. The 16-slice beat profile floors silence at -90 dB and flags a mid-beat sidechain dip after at least 8 beats.
 
 Analysis reports `key: { key, tonic, mode, camelot, confidence, margin }`. The JavaScript `analyze()` helper accepts `expectedKey` as a major/minor key name or Camelot code, adding `expectedCamelot`, `match` and harmonic `compatible` checks (null for undetectable keys). Compose-batch passes its project key and warns on incompatible results.
