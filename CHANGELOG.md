@@ -4,6 +4,8 @@ Tool changes that can affect an agent's saved workflow are listed here. The layo
 
 ## Unreleased
 
+- Add low-band correlation, side-to-mid level and worst-window correlation to audio analysis, with a targeted bass mono-safety warning.
+
 - Add beat-folded sidechain pump depth and dip position to audio analysis, with a targeted mid-beat trigger warning.
 
 - Add tempo-grid bar-energy curves, peak bar, range and drop positions to audio analysis, with two targeted arrangement warnings.
